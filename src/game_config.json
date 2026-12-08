@@ -5135,6 +5135,246 @@
           "costar": "Matt Damon"
         }
       ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-08",
+      "startingActor": "Charlize Theron",
+      "endingActor": "Ana de Armas",
+      "idealPath": [
+        {
+          "film": "15 Minutes",
+          "costar": "Robert De Niro"
+        },
+        {
+          "film": "Hands of Stone",
+          "costar": "Ana de Armas"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-09",
+      "startingActor": "Margot Robbie",
+      "endingActor": "Anthony Hopkins",
+      "idealPath": [
+        {
+          "film": "About Time",
+          "costar": "Mitchell Mullen"
+        },
+        {
+          "film": "RED 2",
+          "costar": "Anthony Hopkins"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-10",
+      "startingActor": "Javier Bardem",
+      "endingActor": "Varun Dhawan",
+      "idealPath": [
+        {
+          "film": "Automata",
+          "costar": "Andy Nyman"
+        },
+        {
+          "film": "Star Wars: The Last Jedi",
+          "costar": "Akshay Kumar"
+        },
+        {
+          "film": "Dishoom",
+          "costar": "Varun Dhawan"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-11",
+      "startingActor": "Awkwafina",
+      "endingActor": "Brad Pitt",
+      "idealPath": [
+        {
+          "film": "Between Two Ferns: The Movie",
+          "costar": "Benedict Cumberbatch"
+        },
+        {
+          "film": "12 Years a Slave",
+          "costar": "Brad Pitt"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-12",
+      "startingActor": "Salman Khan",
+      "endingActor": "Emma Stone",
+      "idealPath": [
+        {
+          "film": "Ajab Prem Ki Ghazab Kahani",
+          "costar": "Darshan Jariwala"
+        },
+        {
+          "film": "Million Dollar Arm",
+          "costar": "Aasif Mandvi"
+        },
+        {
+          "film": "Movie 43",
+          "costar": "Emma Stone"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-13",
+      "startingActor": "Ethan Hawke",
+      "endingActor": "Zendaya",
+      "idealPath": [
+        {
+          "film": "Before the Devil Knows You're Dead",
+          "costar": "Marisa Tomei"
+        },
+        {
+          "film": "Spider-Man: Far From Home",
+          "costar": "Zendaya"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-14",
+      "startingActor": "Oscar Isaac",
+      "endingActor": "Philip Seymour Hoffman",
+      "idealPath": [
+        {
+          "film": "10 Years",
+          "costar": "Chris Pratt"
+        },
+        {
+          "film": "Moneyball",
+          "costar": "Philip Seymour Hoffman"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-15",
+      "startingActor": "Shah Rukh Khan",
+      "endingActor": "Michael B. Jordan",
+      "idealPath": [
+        {
+          "film": "Ae Dil Hai Mushkil",
+          "costar": "Aishwarya Rai Bachchan"
+        },
+        {
+          "film": "The Last Legion",
+          "costar": "Kevin McKidd"
+        },
+        {
+          "film": "Justice League: The Flashpoint Paradox",
+          "costar": "Michael B. Jordan"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-16",
+      "startingActor": "Brad Pitt",
+      "endingActor": "Ranbir Kapoor",
+      "idealPath": [
+        {
+          "film": "Wolfs",
+          "costar": "Poorna Jagannathan"
+        },
+        {
+          "film": "Yeh Jawaani Hai Deewani",
+          "costar": "Ranbir Kapoor"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-17",
+      "startingActor": "Margot Robbie",
+      "endingActor": "Robert Downey Jr.",
+      "idealPath": [
+        {
+          "film": "About Time",
+          "costar": "Rachel McAdams"
+        },
+        {
+          "film": "Sherlock Holmes (2009)",
+          "costar": "Robert Downey Jr."
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-18",
+      "startingActor": "Abhishek Bachchan",
+      "endingActor": "Zendaya",
+      "idealPath": [
+        {
+          "film": "Housefull 3",
+          "costar": "Hiten Patel"
+        },
+        {
+          "film": "Spider-Man: Far From Home",
+          "costar": "Zendaya"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-19",
+      "startingActor": "Austin Butler",
+      "endingActor": "Hugh Jackman",
+      "idealPath": [
+        {
+          "film": "Aliens in the Attic",
+          "costar": "J.K. Simmons"
+        },
+        {
+          "film": "The Front Runner",
+          "costar": "Hugh Jackman"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-20",
+      "startingActor": "Samuel L. Jackson",
+      "endingActor": "Casey Affleck",
+      "idealPath": [
+        {
+          "film": "1408",
+          "costar": "Angel Oquendo"
+        },
+        {
+          "film": "Ocean's Thirteen",
+          "costar": "Casey Affleck"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-21",
+      "startingActor": "Alia Bhatt",
+      "endingActor": "Ana de Armas",
+      "idealPath": [
+        {
+          "film": "Ae Dil Hai Mushkil",
+          "costar": "Aishwarya Rai Bachchan"
+        },
+        {
+          "film": "The Pink Panther 2",
+          "costar": "Frederick Keeve"
+        },
+        {
+          "film": "War Dogs",
+          "costar": "Ana de Armas"
+        }
+      ]
     }
   ]
 }
