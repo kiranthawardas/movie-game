@@ -5375,6 +5375,318 @@
           "costar": "Ana de Armas"
         }
       ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-23",
+      "startingActor": "Riz Ahmed",
+      "endingActor": "Christian Bale",
+      "idealPath": [
+        {
+          "film": "Black Gold",
+          "costar": "Antonio Banderas"
+        },
+        {
+          "film": "Knight of Cups",
+          "costar": "Christian Bale"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-24",
+      "startingActor": "Anne Hathaway",
+      "endingActor": "Oscar Isaac",
+      "idealPath": [
+        {
+          "film": "Alice Through the Looking Glass",
+          "costar": "Karl Farrer"
+        },
+        {
+          "film": "Star Wars: The Last Jedi",
+          "costar": "Oscar Isaac"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-25",
+      "startingActor": "Vidya Balan",
+      "endingActor": "Steven Yeun",
+      "idealPath": [
+        {
+          "film": "Bhool Bhulaiyaa",
+          "costar": "Akshay Kumar"
+        },
+        {
+          "film": "Beautiful Disaster",
+          "costar": "Michael Cudlitz"
+        },
+        {
+          "film": "The Walking Dead: The Return",
+          "costar": "Steven Yeun"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-26",
+      "startingActor": "Brad Pitt",
+      "endingActor": "Anya Taylor-Joy",
+      "idealPath": [
+        {
+          "film": "12 Years a Slave",
+          "costar": "Paul Giamatti"
+        },
+        {
+          "film": "Morgan",
+          "costar": "Anya Taylor-Joy"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-27",
+      "startingActor": "Adam Driver",
+      "endingActor": "Barry Keoghan",
+      "idealPath": [
+        {
+          "film": "Ferrari",
+          "costar": "Jack O'Connell"
+        },
+        {
+          "film": "'71",
+          "costar": "Barry Keoghan"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-28",
+      "startingActor": "Idris Elba",
+      "endingActor": "Colin Farrell",
+      "idealPath": [
+        {
+          "film": "100 Streets",
+          "costar": "Franz Drameh"
+        },
+        {
+          "film": "The Gentlemen",
+          "costar": "Colin Farrell"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-29",
+      "startingActor": "Tom Hanks",
+      "endingActor": "Florence Pugh",
+      "idealPath": [
+        {
+          "film": "A Beautiful Day in the Neighborhood",
+          "costar": "Chris Cooper"
+        },
+        {
+          "film": "Little Women",
+          "costar": "Florence Pugh"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-30",
+      "startingActor": "Amitabh Bachchan",
+      "endingActor": "Anushka Sharma",
+      "idealPath": [
+        {
+          "film": "102 Not Out",
+          "costar": "Rishi Kapoor"
+        },
+        {
+          "film": "Jab Tak Hai Jaan",
+          "costar": "Anushka Sharma"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-31",
+      "startingActor": "Kerry Washington",
+      "endingActor": "Akshay Kumar",
+      "idealPath": [
+        {
+          "film": "Bad Company (2002)",
+          "costar": "Matthew Marsh"
+        },
+        {
+          "film": "Unlocked (2017)",
+          "costar": "Akshay Kumar"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-01",
+      "startingActor": "Halle Berry",
+      "endingActor": "Reese Witherspoon",
+      "idealPath": [
+        {
+          "film": "B.A.P.S",
+          "costar": "Debra Wilson"
+        },
+        {
+          "film": "Sing 2",
+          "costar": "Reese Witherspoon"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-02",
+      "startingActor": "Hrithik Roshan",
+      "endingActor": "Brie Larson",
+      "idealPath": [
+        {
+          "film": "Agneepath",
+          "costar": "Brijendra Kala"
+        },
+        {
+          "film": "Jolly LLB",
+          "costar": "Mohan Kapur"
+        },
+        {
+          "film": "The Marvels",
+          "costar": "Brie Larson"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-03",
+      "startingActor": "Lupita Nyong'o",
+      "endingActor": "Austin Butler",
+      "idealPath": [
+        {
+          "film": "12 Years a Slave",
+          "costar": "Brad Pitt"
+        },
+        {
+          "film": "Once Upon a Time... in Hollywood",
+          "costar": "Austin Butler"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-04",
+      "startingActor": "Austin Butler",
+      "endingActor": "Paul Mescal",
+      "idealPath": [
+        {
+          "film": "Eddington",
+          "costar": "Pedro Pascal"
+        },
+        {
+          "film": "Gladiator II",
+          "costar": "Paul Mescal"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-05",
+      "startingActor": "Tom Hanks",
+      "endingActor": "Joaquin Phoenix",
+      "idealPath": [
+        {
+          "film": "A Hologram for the King",
+          "costar": "Tom Skerritt"
+        },
+        {
+          "film": "SpaceCamp",
+          "costar": "Joaquin Phoenix"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-06",
+      "startingActor": "Oscar Isaac",
+      "endingActor": "Will Smith",
+      "idealPath": [
+        {
+          "film": "10 Years",
+          "costar": "Rosario Dawson"
+        },
+        {
+          "film": "Men in Black II",
+          "costar": "Will Smith"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-07",
+      "startingActor": "Anthony Hopkins",
+      "endingActor": "Paul Mescal",
+      "idealPath": [
+        {
+          "film": "Alexander",
+          "costar": "Rory McCann"
+        },
+        {
+          "film": "Gladiator II",
+          "costar": "Paul Mescal"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-08",
+      "startingActor": "Tom Cruise",
+      "endingActor": "Jessica Chastain",
+      "idealPath": [
+        {
+          "film": "American Made",
+          "costar": "Caleb Landry Jones"
+        },
+        {
+          "film": "The Forgiven",
+          "costar": "Jessica Chastain"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-09",
+      "startingActor": "Chadwick Boseman",
+      "endingActor": "Ethan Hawke",
+      "idealPath": [
+        {
+          "film": "21 Bridges",
+          "costar": "Keith David"
+        },
+        {
+          "film": "Reality Bites",
+          "costar": "Ethan Hawke"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2027-01-10",
+      "startingActor": "Charlize Theron",
+      "endingActor": "Brad Pitt",
+      "idealPath": [
+        {
+          "film": "15 Minutes",
+          "costar": "Paul Herman"
+        },
+        {
+          "film": "Sleepers",
+          "costar": "Brad Pitt"
+        }
+      ]
     }
   ]
 }
